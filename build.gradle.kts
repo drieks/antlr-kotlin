@@ -1,5 +1,5 @@
 buildscript {
-    val kotlinVersion = "1.8.20"
+    val kotlinVersion = "2.5.0"
 
     repositories {
         mavenLocal()
